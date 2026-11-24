@@ -1,32 +1,23 @@
-# CLAUDE.md — YRGO CLO26 Studerande-repo
+# CLAUDE.md — YRGO CLO26 studeranderepo
 
-## ⛔ DETTA ÄR ETT STUDERANDE-REPO
+## ⛔ Det här är studeranderepot
 
-Claude får **aldrig** commita eller pusha direkt till det här repot.
+Claude får **aldrig** committa eller pusha direkt hit, oavsett uppgift och oavsett hur snabbt det verkar.
 
-Det spelar ingen roll vad uppgiften är. Det spelar ingen roll om det verkar snabbt och enkelt.
-**Direkta commits hit är alltid fel.**
+## Enda sättet att publicera
 
-## Det enda godkända sättet att publicera
-
-Kör från lärarrepots `CLO26/`-mapp:
+Kör från lärarrepots `courses/CLO26/`, alltid torrkörning först och `--apply` bara när Marcus sagt till:
 
 ```bash
-bash _scripts/publish_week.sh <kursmapp> <modulmapp>
-```
-
-Exempel:
-```bash
-bash _scripts/publish_week.sh kurs-01-grundlaggande-oop 02_syntax_och_variabler
+python3 _scripts/kopiera_vecka.py <kurs> <kursvecka>    # en vecka, t.ex. kurs-03-fordjupad-oop 2
+python3 _scripts/synka_studerande.py                    # hela repot mot planen (kurs.json)
 ```
 
 ## Varför
 
-Lärarmaterial (tentafrågor, facit, bedömningsunderlag, GDPR-känslig data) har tre gånger
-råkat publiceras till studerande via direkta commits. Det orsakar allvarliga konsekvenser
-för den akademiska integriteten.
+Lärarmaterial (tentafrågor, lösningar, bedömningsstöd, GDPR-känslig data) har tre gånger råkat publiceras
+till studerande via direkta commits.
 
-## Om du öppnat det här repot av misstag
+## Öppnade du det här repot av misstag?
 
-Stäng sessionen. Öppna lärarrepot istället:
-`/home/nionit/git/Kursmaterial/YRGO/yrgo-kursmaterial/`
+Byt till lärarrepot: `~/git/school/yrgo/clo26/courses/`.
