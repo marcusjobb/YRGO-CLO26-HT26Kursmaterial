@@ -1,6 +1,6 @@
 # Inlämning 2: Grupparbete
 
-**Grupp om två. Projektet lämnas in av en person. Reflektionen lämnas in individuellt och privat.**
+**Grupp om två till fyra personer. Projektet lämnas in av en person. Reflektionen lämnas in individuellt och privat.**
 
 ---
 
