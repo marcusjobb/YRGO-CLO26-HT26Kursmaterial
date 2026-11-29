@@ -200,3 +200,23 @@ Varje länk är en röst. En röst från en sida som själv får många röster 
 - Du behöver inte kunna dem utantill. Du ska känna igen problemet och veta att det finns ett färdigt recept.
 
 **Proffsens tips:** innan du skriver en egen sökning eller sortering, kolla om .NET redan har den. Det har den nästan alltid.
+
+---
+
+## Prova själv
+
+![bg right:35% fit](images/qr_algoritmer.png)
+
+Alla sju algoritmerna finns som körbar kod, med kommentarer och testdata:
+
+**github.com/marcusjobb/clo26-algoritmer**
+
+```
+git clone https://github.com/marcusjobb/clo26-algoritmer
+cd clo26-algoritmer
+dotnet run --project Algoritmer
+```
+
+- Låt datorn gissa ditt tal mellan 1 och 100.
+- Skicka posten till Stockholm en snöig dag.
+- Stava fel med flit och se vad Levenshtein föreslår.
