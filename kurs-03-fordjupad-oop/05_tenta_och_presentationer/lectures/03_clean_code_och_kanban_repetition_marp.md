@@ -15,6 +15,8 @@ footer: "© 2025–2026 Nion Education. Får inte användas av andra skolor utan
 
 ## Refaktorering
 
+![bg right:35%](images/koncept_stadad_verkstad.png)
+
 > Refaktorering ändrar hur koden **ser ut**, inte vad den **gör**.
 
 - Kör programmet före och efter. Samma utskrift = du har inte förstört något.
@@ -83,13 +85,21 @@ SRP är S:et i **SOLID**. De andra fyra bokstäverna är bra att ha hört talas 
 
 ---
 
+## Kanban i kaféköket
+
+![h:380](images/koncept_kanban_kok.png)
+
+Fyra kolumner. Den andra har bara två kort. Varför tror du att det är så?
+
+---
+
 ## Kanban
 
 | Begrepp | Betyder |
 |---|---|
 | **Tavla** | Visar allt arbete i kolumner |
 | **Kort** | En uppgift |
-| **Kolumner** | Till exempel To do, Doing, Done |
+| **Kolumner** | Backlog → Working → Test → Done |
 | **WIP-gräns** (Work In Progress) | Max antal kort i en kolumn samtidigt |
 | **Flaskhals** | Där korten fastnar |
 | **Backlog** | Det som väntar på att börja |
@@ -116,7 +126,7 @@ SRP är S:et i **SOLID**. De andra fyra bokstäverna är bra att ha hört talas 
 
 1. Du byter namn på `x` till `totalPrice`. Har programmet ändrat beteende?
 2. Samma momsberäkning finns i tre klasser. Vilken princip bryts?
-3. Kolumnen Doing har fem kort och WIP-gränsen är tre. Vad gör teamet?
+3. Kolumnen Working har fem kort och WIP-gränsen är tre. Vad gör teamet?
 
 ---
 

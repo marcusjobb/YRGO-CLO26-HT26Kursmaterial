@@ -62,6 +62,8 @@ Binärsökning, inbyggd i ett verktyg du redan har.
 
 ## Dijkstra: kortaste vägen
 
+![bg right:40% contain](images/intro_kortaste_vagen.png)
+
 Edsger Dijkstra, Nederländerna, 1956. Han har själv berättat att han kom på algoritmen på ungefär tjugo minuter, på en kaféterrass i Amsterdam, utan papper och penna.
 
 **Problemet:** hitta den kortaste vägen från en plats till alla andra, när vägarna har olika längd.

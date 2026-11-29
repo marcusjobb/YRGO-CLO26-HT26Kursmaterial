@@ -68,6 +68,8 @@ Svar på nästa bild.
 
 ## Backspegel (15 min)
 
+![bg right:35% contain](images/malte_dagsram.png)
+
 Skriv själva först, utan att titta i materialet:
 
 1. Ett designmönster du kan förklara för en kompis

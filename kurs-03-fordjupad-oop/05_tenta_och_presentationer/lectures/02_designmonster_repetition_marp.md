@@ -15,6 +15,8 @@ footer: "© 2025–2026 Nion Education. Får inte användas av andra skolor utan
 
 ## Mönster är snälla verktyg
 
+![bg right:40%](images/koncept_verktygslada.png)
+
 Ett designmönster är en lösning som många har använt på samma sorts problem.
 
 - Det är inte en regel.

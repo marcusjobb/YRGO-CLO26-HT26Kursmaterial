@@ -9,7 +9,9 @@ Uppgift 1–4 görs utan dator om ni vill. Uppgift 5 är kod.
 
 ## Kaféet
 
-Kafé Kanelbullen har ett kassaprogram som ägaren Tjalle skrev en sen kväll. Det fungerar. Ingen vågar röra det.
+![Malte vid kassan](images/malte_kassa.png)
+
+Kafé Kanelbullen har ett kassaprogram som ägaren Malte skrev en sen kväll. Det fungerar. Ingen vågar röra det.
 
 ```csharp
 public class OrderService
@@ -78,10 +80,10 @@ Svara kort, en mening räcker.
 
 1. Kaféet vill spara beställningarna så att de finns kvar när datorn startas om. Räcker en minnesdatabas?
 2. Kaféet har bara en dator och inget nätverk i källaren. Vilken sorts databas passar då: fil, minne eller server?
-3. Tjalle öppnar tio kaféer till som ska se samma försäljning. Vilken sorts databas nu?
+3. Malte öppnar tio kaféer till som ska se samma försäljning. Vilken sorts databas nu?
 4. Vad gör EF Core åt dig som du annars hade fått skriva själv i SQL?
 5. Vad är skillnaden mellan en `abstract class` och ett `interface`, med en mening?
-6. Tjalle byter namn på `t` till `total`. Är det refaktorering? Varför?
+6. Malte byter namn på `t` till `total`. Är det refaktorering? Varför?
 7. Vad betyder DRY, och var i koden ovan skulle det kunna brytas om kaféet får en webbshop?
 8. Vilket regexmönster matchar ett pris som `32` eller `128`, alltså bara siffror?
 
@@ -105,19 +107,19 @@ Har ni formulerat er annorlunda men menar samma sak är det helt rätt.
 
 ## 🟢 Uppgift 2: Kanban i köket
 
-Kaféets Kanban-tavla har kolumnerna **Backlog**, **Doing** (WIP-gräns 2) och **Done**.
+Kaféets Kanban-tavla har kolumnerna **Backlog**, **Working** (WIP-gräns 2), **Test** och **Done**.
 
 Korten: "Baka kanelbullar", "Brygg kaffe", "Diska", "Beställ mjölk", "Torka borden".
 
-1. "Baka" och "Brygg" ligger i Doing. Någon vill dra in "Diska" också. Vad säger tavlan?
+1. "Baka" och "Brygg" ligger i Working. Någon vill dra in "Diska" också. Vad säger tavlan?
 2. "Brygg kaffe" blir klart. Vad händer nu?
-3. Korten blir liggande i Doing hela förmiddagen. Vad kallas det, och vad gör teamet?
+3. Korten blir liggande i Working hela förmiddagen. Vad kallas det, och vad gör teamet?
 
 <details markdown="1">
 <summary>Lösningsförslag</summary>
 
-1. Nej. WIP-gränsen är 2 och Doing är full.
-2. Kortet flyttas till Done. Nu finns det plats, och någon drar nästa kort från Backlog.
+1. Nej. WIP-gränsen är 2 och Working är full.
+2. Kortet flyttas till Test, och sedan till Done när någon har smakat. Nu finns det plats, och någon drar nästa kort från Backlog.
 3. En flaskhals. Teamet hjälps åt att få klart det som redan är påbörjat, i stället för att starta nytt.
 
 </details>

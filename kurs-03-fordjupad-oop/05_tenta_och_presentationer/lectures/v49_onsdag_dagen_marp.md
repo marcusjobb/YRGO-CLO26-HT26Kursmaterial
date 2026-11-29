@@ -24,6 +24,8 @@ footer: "© 2025–2026 Nion Education. Får inte användas av andra skolor utan
 
 ## Tentan
 
+![bg right:40% contain](images/malte_tenta.png)
+
 - Flerval och "dra streck mellan". Ingen kod att skriva.
 - Inga hjälpmedel.
 - Läs hela frågan innan du svarar. Det finns ingen poäng för att bli klar först.
