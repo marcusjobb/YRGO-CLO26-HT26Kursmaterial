@@ -39,6 +39,8 @@ Ett designmönster är en lösning som många har använt på samma sorts proble
 
 ## Strategy
 
+![bg right:28% fit](images/qr_strategy.png)
+
 ```csharp
 public interface IAttackStrategy
 {
@@ -59,6 +61,8 @@ public class Hero(string name, IAttackStrategy weapon)
 
 ## Factory
 
+![bg right:28% fit](images/qr_factory.png)
+
 ```csharp
 public static class MonsterFactory
 {
@@ -76,6 +80,8 @@ public static class MonsterFactory
 ---
 
 ## Observer
+
+![bg right:28% fit](images/qr_observer.png)
 
 ```csharp
 public class Hero
@@ -95,6 +101,8 @@ Du har sett det förut: `button.Click += ...` i Windows Forms.
 
 ## Builder
 
+![bg right:28% fit](images/qr_builder.png)
+
 ```csharp
 var villain = new CharacterBuilder()
     .Named("Morgana")
@@ -109,6 +117,8 @@ var villain = new CharacterBuilder()
 
 ## Repository
 
+![bg right:28% fit](images/qr_repository.png)
+
 ```csharp
 public interface IHeroRepository
 {
@@ -122,6 +132,7 @@ Programmet pratar med interfacet. Bakom det kan det ligga EF Core, MongoDB eller
 **Känn igen det:** en klass vars enda jobb är att spara och hämta en sorts objekt.
 
 ---
+
 
 ## Vilket mönster? (2 min, prata med grannen)
 
@@ -147,23 +158,9 @@ Svar på nästa bild.
 
 ## UML: klassdiagram
 
-```mermaid
-classDiagram
-    class Hero {
-        +string Name
-        +IAttackStrategy Weapon
-        +Attack() string
-    }
-    class IAttackStrategy {
-        <<interface>>
-        +Attack(string attackerName) string
-    }
-    class SwordAttack
-    class BowAttack
-    IAttackStrategy <|.. SwordAttack
-    IAttackStrategy <|.. BowAttack
-    Hero --> IAttackStrategy
-```
+![h:500](diagrams/02_designmonster_repetition_marp_1.png)
+
+<!-- mermaid: diagrams/02_designmonster_repetition_marp_1.mmd -->
 
 ---
 

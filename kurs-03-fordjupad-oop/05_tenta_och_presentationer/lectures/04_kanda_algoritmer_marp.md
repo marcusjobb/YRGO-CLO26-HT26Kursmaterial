@@ -57,6 +57,7 @@ Git hoppar till mitten. Du testar och säger `good` eller `bad`. Halva högen f�
 ```
 
 Binärsökning, inbyggd i ett verktyg du redan har.
+_Minns du spelet "gissa ett tal mellan 1 och 100"?_
 
 ---
 
@@ -106,10 +107,10 @@ Paul Jaccard var botaniker. År 1901 jämförde han vilka växter som fanns i ol
 Jaccard = gemensamma / alla tillsammans
 ```
 
-| | Har sett |
+| | Blommor som växer i dalen |
 |---|---|
-| Anna | Dune, Alien, Up |
-| Bo | Dune, Alien, Cars |
+| Dal 1 | Edelweiss, alpros, fjällsippa |
+| Dal 2 | Edelweiss, alpros, taklök |
 
 Gemensamma: 2. Alla tillsammans: 4. **Jaccard = 2 / 4 = 0,5**
 
