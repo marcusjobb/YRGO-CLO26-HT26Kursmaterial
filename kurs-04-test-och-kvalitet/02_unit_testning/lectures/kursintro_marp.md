@@ -99,7 +99,12 @@ Termlistan finns i veckans material
 
 - Du lämnar in **båda** inlämningarna
 - Du klarar **tentan**
-- **G** och **VG:** vi går igenom kraven närmare när inlämning 1 delas ut
+- **G:** du har uppnått kursens mål: du kan förklara begreppen, skriva och köra unit tests och arbeta agilt
+- **VG:** du går längre, i inlämningarna:
+  - avancerade testscenarier, automatiserade tester och att analysera testresultaten
+  - **refaktorera** kod och **motivera** dina beslut
+  - utvärdera vad som hade kunnat göras effektivare
+- Vi går igenom kraven närmare när inlämning 1 delas ut
 
 ---
 
