@@ -30,12 +30,12 @@ Du får två filer:
 
 **1. Lägg zippen på rätt plats**
 
-Packa **inte** upp zippen. Kopiera hela `KonsolXUnit-VisualStudio.zip` till mallmappen:
+Packa **inte** upp zippen. Kopiera hela `KonsolXUnit-VisualStudio.zip` till mappen för användarmallar. Du hittar rätt mapp så här:
 
-- Visual Studio 2022: `Dokument\Visual Studio 2022\Templates\ProjectTemplates`
-- Visual Studio 2026: `Dokument\Visual Studio 18\Templates\ProjectTemplates`
+1. **Tools** → **Options…** → **Projects and Solutions** → **Locations**.
+2. Läs raden **User project templates location**. Kopiera zippen dit.
 
-Ligger din Dokument-mapp i OneDrive? Då är det den mappen som gäller. Det enklaste sättet att hitta rätt är att klistra in sökvägen i Utforskaren.
+Det brukar vara `Dokument\Visual Studio 18\Templates\ProjectTemplates` för Visual Studio 2026. Ser du bara en mapp som heter `Visual Studio 2022`? Den är troligen inte den som Visual Studio 2026 använder, så lita på sökvägen i rutan. Saknas mappen, skapa den. Mer hjälp finns i README:n i `examples`.
 
 **2. Starta om Visual Studio**
 

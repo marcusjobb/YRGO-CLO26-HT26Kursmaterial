@@ -13,16 +13,27 @@ Du behöver också **.NET 11 SDK**. Kolla i en terminal: `dotnet --version` ska 
 
 ## Visual Studio
 
-Kopiera `KonsolXUnit-VisualStudio.zip` till mallmappen för din version. **Packa inte upp den.**
+Kopiera `KonsolXUnit-VisualStudio.zip` till Visual Studios mapp för **användarmallar**. **Packa inte upp den.**
 
-| Din version | Lägg zippen här |
-|-------------|-----------------|
-| Visual Studio 2022 | `Dokument\Visual Studio 2022\Templates\ProjectTemplates` |
+### Så hittar du rätt mapp (gissa inte, fråga Visual Studio)
+
+1. Öppna Visual Studio.
+2. **Tools** → **Options…**
+3. Gå till **Projects and Solutions** → **Locations**.
+4. Läs raden **User project templates location**. Det är mappen du ska kopiera zippen till.
+
+Mappen brukar heta så här, men det som står i rutan gäller alltid:
+
+| Visual Studio | Brukar vara |
+|---------------|-------------|
 | Visual Studio 2026 | `Dokument\Visual Studio 18\Templates\ProjectTemplates` |
+| Visual Studio 2022 | `Dokument\Visual Studio 2022\Templates\ProjectTemplates` |
 
-**Tips för att hitta mappen:** öppna Utforskaren, klistra in `%USERPROFILE%\Documents` i adressfältet och tryck Enter. Ligger din Dokument-mapp i OneDrive? Då är det den mappen som gäller, så leta efter `Visual Studio 2022` eller `Visual Studio 18` där.
+**Ser du bara mappen `Visual Studio 2022`, fast du kör Visual Studio 2026?** Det är inget fel. Den mappen kan vara en tom rest från något annat, och den är troligen *inte* den Visual Studio 2026 använder. Lita på sökvägen i rutan *User project templates location*. Finns inte mappen som står där? Skapa den, inklusive undermapparna `Templates` och `ProjectTemplates`.
 
-Saknas mappen `Templates\ProjectTemplates`? Skapa den. Starta sedan om Visual Studio helt.
+**Tips:** klistra in sökvägen i Utforskarens adressfält. Ligger din Dokument-mapp i OneDrive? Då är det den mappen som gäller, och rutan i Visual Studio visar det.
+
+Starta sedan om Visual Studio helt.
 
 Mallen heter **Konsolapp + xUnit-tester** i *Create a new project*.
 
