@@ -77,7 +77,7 @@ public string this[int position]
 ## Dagens ämnen
 
 - **Kursen:** vad vi ska göra, vecka för vecka
-- **Lektion:** Vad är ett unit test? (`unit_test_och_aaa_marp.md`)
+- **Lektion:** Vad är ett unit test? (`11_unit_test_och_aaa_marp.md`)
 - **Live:** koppla in xUnit, första gröna testet (`koppla_in_xunit.md`)
 - **Övning:** 🕵️ Gissa metoden, sida 1 (`gissa_metoden_1.md`)
 
@@ -111,9 +111,10 @@ Sedan tar vi några snabba frågor tillsammans.
 
 **Onsdag 9 december:**
 
-- 🕷️ **Vad kan gå fel?** Skrik ut vad som kan gå sönder
-- **TDD:** testet först, kod sen
-- Gissa metoden, sida 2
+- 🔁 **Repetition:** tester och AAA
+- 🕵️ **Gissa metoden, sida 2**
+- 📼 **TDD:** testet först, kod sen (röd, grön, blå)
+- 🔎 **Vänd på det:** ett mysterium att utreda
 
 **Till tisdag eller torsdag (ingen deadline):**
 

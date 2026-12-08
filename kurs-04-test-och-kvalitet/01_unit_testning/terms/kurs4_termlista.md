@@ -69,6 +69,82 @@ Att städa och förbättra koden **utan att ändra vad den gör**. Testerna säg
 
 📖 *Läs mer:* [C#-boken: Testdriven utveckling](https://marcusjobb.github.io/programmering-csharp/testing/tdd/)
 
+### Vakt · Guard clause
+
+En kontroll **först i metoden** som stoppar felaktig indata innan resten av koden rör den. Är något fel kastar vi ett tydligt fel, eller svarar med `null`.
+
+```csharp
+if (string.IsNullOrWhiteSpace(name))
+    return false;
+```
+
+*Som dörrvakten på festen: han tittar på alla vid dörren, så att ingen krånglig person kommer in och förstör kvällen.*
+
+### Gränsvärde · Boundary value
+
+Värdet **precis vid en gräns** i en regel. Är åldern giltig mellan 0 och 17 testar vi `-1`, `0`, `17` och `18`: ett värde precis utanför och ett precis innanför varje gräns. Det är där `<` och `<=` lätt blir fel.
+
+### `Assert.Throws`
+
+Ett sätt att testa att en metod **kastar ett förväntat fel**. Testet är grönt om rätt sorts undantag kommer, och rött om inget fel kommer eller om det är en annan sort.
+
+```csharp
+Assert.Throws<ArgumentOutOfRangeException>(() => bag[2]);
+```
+
+### `null` och `string?` · Nullable
+
+`null` betyder **"inget värde alls"**. Det är inte samma sak som en tom text (`""`). Anropar du `.Length` på `null` kraschar det med `NullReferenceException`.
+`string?` med frågetecken säger ärligt att värdet **kan vara** `null`, så metoden ska vara beredd på det.
+
+### `TryParse`
+
+Ett sätt att göra om text till ett tal **utan att krascha**. Den svarar `true` eller `false` i stället för att kasta ett fel.
+
+```csharp
+if (!int.TryParse(input, out int age))
+    return null;
+```
+
+*Text från en människa kan vara vad som helst, så `"sju"` ska inte få programmet att falla.*
+
+### Indexer
+
+Gör att ett **objekt** kan läsas med hakparenteser, som en array: `bag[1]`. Du bestämmer själv vad som händer när platsen inte finns, till exempel att kasta ett tydligt fel.
+
+```csharp
+public string this[int position] { get { return _gifts[position]; } }
+```
+
+### `[Theory]` och `[InlineData]`
+
+`[Theory]` kör **samma test flera gånger** med olika värden. Varje `[InlineData(...)]` är en omgång. Då slipper du kopiera nästan likadana `[Fact]`-metoder.
+
+```csharp
+[Theory]
+[InlineData(0)]
+[InlineData(17)]
+public void Valid_ages_are_accepted(int age) { /* ... */ }
+```
+
+
+### Testa en lista · `Assert.Empty`, `Single`, `Contains`
+
+En lista (`List<T>`) har egna kontroller i xUnit:
+
+| Assert | Kollar |
+|---|---|
+| `Assert.Empty(lista)` | att listan är **tom** |
+| `Assert.Single(lista)` | att den har **exakt ett** element |
+| `Assert.Contains(x, lista)` | att `x` finns **någonstans** i listan |
+| `Assert.Equal(förväntad, lista)` | att alla element **och ordningen** stämmer |
+
+Kanterna för en lista är: tom, ett element, dubblett, ordning och `null` eller tom text som nytt element.
+
+### Överanpassning
+
+När koden bara är skriven så att **just de tester du har** blir gröna, till exempel `if (children == 3) return 6;`. Ett grönt test bevisar inte att koden är rätt, bara att den klarar det testet. Svaret är ett nytt test med andra värden.
+
 ### TDD · Test-Driven Development (testdriven utveckling)
 
 Du skriver **testerna innan koden**. Det går till så, en regel i taget:
