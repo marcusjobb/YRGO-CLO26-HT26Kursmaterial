@@ -1,0 +1,110 @@
+{
+  "bilder": [
+    {
+      "id": "b-0001",
+      "fil": "nissar_sprint.png",
+      "beskrivning": "Elves racing to make paper balls at a workshop table with a stopwatch, sprint timer, funny chaos, comic style",
+      "taggar": [
+        "sprint",
+        "tidtagarur",
+        "nissar"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Elves racing to make paper balls at a workshop table with a stopwatch, sprint timer, funny chaos, comic style",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361175,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0002",
+      "fil": "retro_tre_kolumner.png",
+      "beskrivning": "Elves sitting in a circle in a workshop in front of a board with three columns marked with a smiley, a sad face and a light bulb, sticky notes, retrospective, comic style",
+      "taggar": [
+        "scrum",
+        "retro",
+        "retrospektiv"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Elves sitting in a circle in a workshop in front of a board with three columns marked with a smiley, a sad face and a light bulb, sticky notes, retrospective, comic style",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361525,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0003",
+      "fil": "tomte_fel_present.png",
+      "beskrivning": "Santa on Christmas Eve opening a gift to a child who is disappointed, the gift is a wrong present, a calendar on the wall showing six months passed, comic style",
+      "taggar": [
+        "vattenfall",
+        "agilt",
+        "fel-present"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Santa on Christmas Eve opening a gift to a child who is disappointed, the gift is a wrong present, a calendar on the wall showing six months passed, comic style",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361425,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0004",
+      "fil": "nisse_planning_poker.png",
+      "beskrivning": "A cute elf holding up a playing card in the air, other elves around a table also holding up cards, planning poker in a workshop, comic style, numbers on cards",
+      "taggar": [
+        "scrum",
+        "planning-poker",
+        "estimering"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. A cute elf holding up a playing card in the air, other elves around a table also holding up cards, planning poker in a workshop, comic style, numbers on cards",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0336145,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0005",
+      "fil": "scrumtavla_nissar.png",
+      "beskrivning": "Cheerful elves in a Santa's workshop standing at a big whiteboard kanban board with three columns and colorful sticky notes, comic style, no readable text",
+      "taggar": [
+        "scrum",
+        "kanban",
+        "tavla"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Cheerful elves in a Santa's workshop standing at a big whiteboard kanban board with three columns and colorful sticky notes, comic style, no readable text",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361375,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0006",
+      "fil": "tomte_product_owner.png",
+      "beskrivning": "Santa Claus holding a long wish list scroll, pointing at it while elves gather around him listening, comic style, workshop background",
+      "taggar": [
+        "scrum",
+        "product-owner",
+        "tomten"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Santa Claus holding a long wish list scroll, pointing at it while elves gather around him listening, comic style, workshop background",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.033612,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0007",
+      "fil": "tomte_last_fel.png",
+      "beskrivning": "Santa Claus holding a long wish list in both hands, staring at it with wide horrified eyes, mouth open, realising he has misread it, a blue bicycle and a cycling helmet drawn on the list, sweat drops, comic style",
+      "taggar": [
+        "tomte",
+        "onskelista",
+        "missforstand",
+        "fel"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Santa Claus holding a long wish list in both hands, staring at it with wide horrified eyes, mouth open, realising he has misread it, a blue bicycle and a cycling helmet drawn on the list, sweat drops, comic style",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0336175,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai"
+    }
+  ]
+}
