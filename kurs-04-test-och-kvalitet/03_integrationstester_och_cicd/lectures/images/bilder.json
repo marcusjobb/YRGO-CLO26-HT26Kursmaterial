@@ -1,0 +1,375 @@
+{
+  "bilder": [
+    {
+      "id": "b-0001",
+      "fil": "testpyramid_presenter.png",
+      "beskrivning": "A pyramid built of gift boxes, a very wide bottom layer of many small tiny boxes, a middle layer with fewer medium boxes, a tiny single large box on top, elves climbing it, comic",
+      "taggar": [
+        "testpyramid",
+        "integrationstest",
+        "pyramid"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. A pyramid built of gift boxes, a very wide bottom layer of many small tiny boxes, a middle layer with fewer medium boxes, a tiny single large box on top, elves climbing it, comic",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361575,
+      "skapad": "2026-12-15",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0002",
+      "fil": "databas_snoglob.png",
+      "beskrivning": "A snow globe containing a little database cylinder and a tiny elf, sitting on a workshop desk, snow swirling, cozy, comic",
+      "taggar": [
+        "databas",
+        "sqlite",
+        "minne"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. A snow globe containing a little database cylinder and a tiny elf, sitting on a workshop desk, snow swirling, cozy, comic",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361225,
+      "skapad": "2026-12-15",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0003",
+      "fil": "flaky_klocka.png",
+      "beskrivning": "A confused elf staring at a wall calendar and an alarm clock where the dates keep changing by themselves, a tiny gremlin pulling the calendar pages, comic",
+      "taggar": [
+        "flaky",
+        "tid",
+        "datetime"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. A confused elf staring at a wall calendar and an alarm clock where the dates keep changing by themselves, a tiny gremlin pulling the calendar pages, comic",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0336135,
+      "skapad": "2026-12-15",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0004",
+      "fil": "tomtens_semester.png",
+      "beskrivning": "Santa lying in a hammock between two snowy fir trees with a laptop on his belly, Christmas lights, a cup of cocoa, night sky, relaxed, comic",
+      "taggar": [
+        "jul",
+        "semester",
+        "laptop"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Santa lying in a hammock between two snowy fir trees with a laptop on his belly, Christmas lights, a cup of cocoa, night sky, relaxed, comic",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361375,
+      "skapad": "2026-12-15",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0005",
+      "fil": "tva_rum_en_vag.png",
+      "beskrivning": "Two elves in separate rooms handing over a small package through a hatch in the wall, one elf holds a tiny kitchen scale, the other stands beside a gigantic sleigh scale, they misunderstand each other, comic",
+      "taggar": [
+        "enhet",
+        "gram",
+        "kilo",
+        "integrationstest"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Two elves in separate rooms handing over a small package through a hatch in the wall, one elf holds a tiny kitchen scale, the other stands beside a gigantic sleigh scale, they misunderstand each other, comic",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.033616,
+      "skapad": "2026-12-15",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0006",
+      "fil": "tomte_shake_it_off.png",
+      "beskrivning": "Santa Claus cheerfully dancing and shaking snow off his coat on a stage with confetti, joyful, comic",
+      "taggar": [
+        "rott",
+        "test",
+        "dans"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Santa Claus cheerfully dancing and shaking snow off his coat on a stage with confetti, joyful, comic",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361075,
+      "skapad": "2026-12-15",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0007",
+      "fil": "mars_orbiter_serie.png",
+      "beskrivning": "A small cartoon space probe flying too low past a red planet, a giant ruler and a measuring tape floating in space, funny, kid-friendly",
+      "taggar": [
+        "mars",
+        "rymdfarkost",
+        "historia"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. A small cartoon space probe flying too low past a red planet, a giant ruler and a measuring tape floating in space, funny, kid-friendly",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361325,
+      "skapad": "2026-12-15",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0008",
+      "fil": "cicd_nissarna_rullband.png",
+      "beskrivning": "Elves standing along a conveyor belt in a workshop where finished presents pass a scanner and get a big green checkmark stamped on them, comic",
+      "taggar": [
+        "cicd",
+        "pipeline",
+        "rullband"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Elves standing along a conveyor belt in a workshop where finished presents pass a scanner and get a big green checkmark stamped on them, comic",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.033613,
+      "skapad": "2026-12-15",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0009",
+      "fil": "slade_lyfter_inte.png",
+      "beskrivning": "Santa and two puzzled elves standing next to a big sleigh piled high with presents that refuses to lift off the ground, sleigh runners stuck in the snow, funny",
+      "taggar": [
+        "slade",
+        "vikt",
+        "integrationstest"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Santa and two puzzled elves standing next to a big sleigh piled high with presents that refuses to lift off the ground, sleigh runners stuck in the snow, funny",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361375,
+      "skapad": "2026-12-15",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0010",
+      "fil": "tackning_snotacke.png",
+      "beskrivning": "A snow blanket covering a whole cottage roof except one small bare hole where a spider is sitting, elf pointing at it with a flashlight, comic",
+      "taggar": [
+        "tackning",
+        "coverage"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. A snow blanket covering a whole cottage roof except one small bare hole where a spider is sitting, elf pointing at it with a flashlight, comic",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.033613,
+      "skapad": "2026-12-15",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "fil": "detektiv_tomte.png",
+      "beskrivning": "Detective Santa with a magnifying glass, comic style",
+      "taggar": [],
+      "prompt": "",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "id": "b-0011",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "fil": "fuskaren.png",
+      "beskrivning": "A grinning elf slipping a note into an answer-key machine while Santa watches through a magnifying glass, comic style",
+      "taggar": [],
+      "prompt": "",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "id": "b-0012",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "fil": "kalender_jul.png",
+      "beskrivning": "Christmas calendar with many days crossed out, comic style",
+      "taggar": [],
+      "prompt": "",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "id": "b-0013",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "id": "b-0014",
+      "fil": "nissar_sprint.png",
+      "beskrivning": "Elves racing to make paper balls at a workshop table with a stopwatch, sprint timer, funny chaos, comic style",
+      "taggar": [
+        "sprint",
+        "tidtagarur",
+        "nissar"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Elves racing to make paper balls at a workshop table with a stopwatch, sprint timer, funny chaos, comic style",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361175,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "fil": "nisse_lon.png",
+      "beskrivning": "An elf with a bowl of cake batter and a spoon, comic style",
+      "taggar": [],
+      "prompt": "",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "id": "b-0015",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "id": "b-0016",
+      "fil": "nisse_planning_poker.png",
+      "beskrivning": "A cute elf holding up a playing card in the air, other elves around a table also holding up cards, planning poker in a workshop, comic style, numbers on cards",
+      "taggar": [
+        "scrum",
+        "planning-poker",
+        "estimering"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. A cute elf holding up a playing card in the air, other elves around a table also holding up cards, planning poker in a workshop, comic style, numbers on cards",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0336145,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "fil": "onskelista.png",
+      "beskrivning": "A long wish list scroll, comic style",
+      "taggar": [],
+      "prompt": "",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "id": "b-0017",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "id": "b-0018",
+      "fil": "retro_tre_kolumner.png",
+      "beskrivning": "Elves sitting in a circle in a workshop in front of a board with three columns marked with a smiley, a sad face and a light bulb, sticky notes, retrospective, comic style",
+      "taggar": [
+        "scrum",
+        "retro",
+        "retrospektiv"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Elves sitting in a circle in a workshop in front of a board with three columns marked with a smiley, a sad face and a light bulb, sticky notes, retrospective, comic style",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361525,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "fil": "sabotor.png",
+      "beskrivning": "A masked elf with a wrench sneaking up to a toy machine, comic style",
+      "taggar": [],
+      "prompt": "",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "id": "b-0019",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "fil": "scrum_cykel.png",
+      "beskrivning": "scrum_cykel.png",
+      "taggar": [],
+      "prompt": "",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "id": "b-0020",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "id": "b-0021",
+      "fil": "scrumtavla_nissar.png",
+      "beskrivning": "Cheerful elves in a Santa's workshop standing at a big whiteboard kanban board with three columns and colorful sticky notes, comic style, no readable text",
+      "taggar": [
+        "scrum",
+        "kanban",
+        "tavla"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Cheerful elves in a Santa's workshop standing at a big whiteboard kanban board with three columns and colorful sticky notes, comic style, no readable text",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361375,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "fil": "spindel_klattrar_ner.png",
+      "beskrivning": "A spider climbing down from the ceiling, comic style",
+      "taggar": [],
+      "prompt": "",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "id": "b-0022",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "id": "b-0023",
+      "fil": "tomte_fel_present.png",
+      "beskrivning": "Santa on Christmas Eve opening a gift to a child who is disappointed, the gift is a wrong present, a calendar on the wall showing six months passed, comic style",
+      "taggar": [
+        "vattenfall",
+        "agilt",
+        "fel-present"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Santa on Christmas Eve opening a gift to a child who is disappointed, the gift is a wrong present, a calendar on the wall showing six months passed, comic style",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361425,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "id": "b-0024",
+      "fil": "tomte_last_fel.png",
+      "beskrivning": "Santa Claus holding a long wish list in both hands, staring at it with wide horrified eyes, mouth open, realising he has misread it, a blue bicycle and a cycling helmet drawn on the list, sweat drops, comic style",
+      "taggar": [
+        "tomte",
+        "onskelista",
+        "missforstand",
+        "fel"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Santa Claus holding a long wish list in both hands, staring at it with wide horrified eyes, mouth open, realising he has misread it, a blue bicycle and a cycling helmet drawn on the list, sweat drops, comic style",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0336175,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "id": "b-0025",
+      "fil": "tomte_product_owner.png",
+      "beskrivning": "Santa Claus holding a long wish list scroll, pointing at it while elves gather around him listening, comic style, workshop background",
+      "taggar": [
+        "scrum",
+        "product-owner",
+        "tomten"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Santa Claus holding a long wish list scroll, pointing at it while elves gather around him listening, comic style, workshop background",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.033612,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "fil": "tomte_vettskramd.png",
+      "beskrivning": "A frightened Santa Claus, comic style",
+      "taggar": [],
+      "prompt": "",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0,
+      "skapad": "2026-12-13",
+      "upphovsratt": "genererad_ai",
+      "id": "b-0026",
+      "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    }
+  ]
+}
