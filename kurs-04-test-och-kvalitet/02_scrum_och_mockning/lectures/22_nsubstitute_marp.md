@@ -138,6 +138,78 @@ await client.Received(1).AskAsync(Arg.Is<string>(p =>
 
 <!-- _class: lead -->
 
+# 🤒 Rudolf är sjuk
+
+Det här händer i **alla** grupper, förr eller senare.
+
+---
+
+## Måndag, daily scrum
+
+> **Snöflinga:** Var är Rudolf?
+>
+> **Chatten:** *"Feber 39. Näsan lyser så mycket att jag inte kan sova. Jag hann inte skriva `FileStore`. Förlåt! 🫠"*
+>
+> **Snöflinga:** Men `ChatLog` behöver ju `FileStore` för att kunna skriva till disk!
+>
+> **Pepparkaka:** Och sprintreview är på fredag.
+
+Tre val:
+
+1. Vänta på Rudolf. 😴
+2. Skriv hans klass själva och få en merge-konflikt när han kommer tillbaka. 😬
+3. ...
+
+---
+
+## Man väntar inte. Man mockar.
+
+Vi har inte `FileStore`, men vi har **interfacet** `IFileStore`. Då räcker det.
+
+```csharp
+// FileStore finns inte än. Det gör inget, interfacet finns.
+var files = Substitute.For<IFileStore>();
+files.Exists("chatlog.json").Returns(false);
+var log = new ChatLog(files, "chatlog.json");
+
+log.Save("Hej Tomten!", reply);
+
+files.Received(1).WriteAllText("chatlog.json",
+    Arg.Is<string>(json => json.Contains("Hej Tomten!")));
+```
+
+Ni testar `ChatLog` fullt ut, utan en enda rad av Rudolfs kod.
+
+---
+
+<!-- _class: lead -->
+
+# 🎤 Fake it 'til you make it
+
+> *They said, "Babe, you gotta fake it 'til you make it" and I did*
+>
+> Taylor Swift, *I Can Do It With a Broken Heart*
+
+Rudolf har 39 grader i feber. Er sprint har inget av det.
+
+![w:440](images/rudolf_sjuk_slojor.png)
+
+---
+
+## ...och sen: *make it*
+
+När Rudolf är frisk:
+
+1. Han skriver `FileStore : IFileStore`.
+2. Ni byter mocken mot hans klass i `Program.cs`. En rad.
+3. Testerna ändras **inte**. De berodde aldrig på klassen, bara på interfacet.
+
+**Men:** att fejka är inte samma sak som *klart*. Mocken bevisar att `ChatLog` gör rätt. Den bevisar ingenting om att `FileStore` fungerar. Det testas på riktigt senare, och det är precis det **integrationstester** är till för (nästa vecka). 🎄
+
+---
+
+<!-- _class: lead -->
+
 # 🚨 Fällan: HTTP 200 men ändå fel
 
 AI-tjänsten vi använder i inlämningen kan svara **HTTP 200** (alltså "allt gick bra") men med texten `status: FAILURE` i svaret.
@@ -145,6 +217,8 @@ AI-tjänsten vi använder i inlämningen kan svara **HTTP 200** (alltså "allt g
 Din kod tror att allt är lugnt. Barnet får ett felmeddelande som julklapp. 🎁💥
 
 Det här är **precis** den sortens fel som mockar är bra på att fånga.
+
+![w:340](images/tomte_failure_paket.png)
 
 ---
 
@@ -237,10 +311,3 @@ sender.Received(1).Send("tomten@norrpolen.se", Arg.Any<string>());
 ```
 
 Exakt värde för adressen, `Arg.Any` för texten, eftersom texten inte är poängen här.
-
----
-
-<!-- Bildplatser som saknas (beställ med bildgen.py, --stil-forval intro):
-     1. Nisse med en rolig låtsasmask som står bakom ett skynke (mocken)
-     2. Tomte som öppnar ett paket med lappen "FAILURE" inuti (felsvaret)
--->
