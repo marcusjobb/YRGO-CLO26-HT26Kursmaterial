@@ -142,6 +142,10 @@ await client.Received(1).AskAsync(Arg.Is<string>(p =>
 
 Det här händer i **alla** grupper, förr eller senare.
 
+Rudolf har 39 grader i feber.
+
+![w:440](images/rudolf_sjuk_slojor.png)
+
 ---
 
 ## Måndag, daily scrum
@@ -189,10 +193,6 @@ Ni testar `ChatLog` fullt ut, utan en enda rad av Rudolfs kod.
 > *They said, "Babe, you gotta fake it 'til you make it" and I did*
 >
 > Taylor Swift, *I Can Do It With a Broken Heart*
-
-Rudolf har 39 grader i feber. Er sprint har inget av det.
-
-![w:440](images/rudolf_sjuk_slojor.png)
 
 ---
 
