@@ -19,33 +19,17 @@ Marcus Ackre Medina · YRGO · CLO26
 
 ---
 
-## Tjalle har en idé
+## Mocka allt, och du testar luft
 
-**Nisse Tjalle:** Jag skriver ett test som kör hela vägen: vågen, släden, allt!
+Nisse Tjalle vill skriva ett test som kör hela vägen. Så han mockar vågen och mockar släden.
 
-**Nisse Kajsa:** Då mockar vi bara allt. Går jättefort!
+Tomten undrar: *"Och vad är det du testar då?"*
 
-**Nisse Tjalle:** Okej. Jag mockar vågen och jag mockar släden.
+Ingenting. Luft. 🌬️
 
-**Tomten:** Och vad är det du testar då?
-
-**Nisse Tjalle:** ...
-
-**Tomten:** Luft, Tjalle. Du testar luft. 🌬️
+Du **vill** byta ut något, annars blir testet långsamt. Men vad?
 
 ![w:300 En nisse som fuskar med en svarsnyckel medan Tomten kikar](images/fuskaren.png)
-
----
-
-## Cliffhangern
-
-Om du byter ut **alla** delar mot låtsasdelar testar du bara att låtsasdelarna är snälla mot varandra.
-
-Men du **vill** byta ut *något*, annars blir testet långsamt och dyrt.
-
-*Vad ska man byta ut, och vad ska man behålla?*
-
-![w:360 Tomten som provsmakar kladdkaka](images/nisse_lon.png)
 
 ---
 
@@ -60,7 +44,7 @@ Men du **vill** byta ut *något*, annars blir testet långsamt och dyrt.
 - 🕒 klockan
 - 💳 betalning
 
-Det som ligger **inne** i ditt program (dina egna klasser) ska vara **äkta**.
+Dina egna klasser ska vara **äkta**.
 
 ---
 
@@ -78,9 +62,7 @@ public interface ISleighLoader
 }
 ```
 
-Två delar som ska prata med varandra. Vågen ger ett heltal. Släden tar emot heltal.
-
-*Notera: inget säger **vilken enhet** talen har.* 🤔
+Vågen ger ett heltal. Släden tar emot heltal. Lägg märke till att inget säger **vilken enhet**. 🤔
 
 ---
 
@@ -134,7 +116,7 @@ public class SleighPlanner(IPresentScale scale, ISleighLoader loader)
 
 ---
 
-## Enhetstester: vågen och släden
+## Enhetstester: alla gröna
 
 ```csharp
 [Fact]
@@ -152,11 +134,15 @@ public void CanLift_UnderTheLimit_ReturnsTrue()
 }
 ```
 
-Och ett test för att över gränsen ger `false`. Alla gröna. ✅
+Plus ett test för att över gränsen ger `false`, och ett för planeraren med mockar. Elva tester, **elva gröna**. 🎉
+
+```text
+Passed!  - Failed: 0, Passed: 11
+```
 
 ---
 
-## Enhetstest: planeraren med mockar
+## Planeraren med mockar
 
 ```csharp
 [Fact]
@@ -176,23 +162,7 @@ public void CanLoad_SendsTheWeightsToTheLoader()
 }
 ```
 
----
-
-## Kör alla tester
-
-```bash
-dotnet test
-```
-
-```text
-Passed!  - Failed: 0, Passed: 11
-```
-
-Elva gröna. Tjalle och Kajsa jublar. 🎉
-
-*Men vi har inte låtit vågen och släden mötas.*
-
-![w:340 Två nissar som firar](images/nisse_planning_poker.png)
+Mocken kollar att vikterna **skickas vidare**. Men vågen och släden har fortfarande aldrig träffats.
 
 ---
 
@@ -214,7 +184,7 @@ public class SleighIntegrationTests
 }
 ```
 
-🙋 **Skrik om du kan svaret:** grönt eller rött?
+## 🙋 Skrik om du kan svaret: grönt eller rött?
 
 ---
 
@@ -232,36 +202,19 @@ Failed!  - Failed: 1, Passed: 11, Total: 12
 
 Elva gröna, **ett rött**. Samma kod, men nu **tillsammans**.
 
-![w:400 Tomten och nissar som drar och skjuter en släde som inte rör sig](images/slade_lyfter_inte.png)
+Oh noes... lugnt. Rött är inget misslyckande, det är ett **tips**. 🔴➡️🟢
 
 ---
 
 ## Varför?
 
-Vågen: nalle 450, tåg 1200. Tillsammans **1 650**.
+Vågen: nalle 450, tåg 1200. Tillsammans **1 650**. Släden: gränsen är 500. `1650 <= 500`? **Nej.**
 
-Släden: gränsen är 500. `1650 <= 500`? **Nej.**
+Tjalles tal är **gram**. Kajsa tror att det är **kilo**.
 
-Fast Tjalles tal är **gram** (1,65 kilo), och Kajsa tror att det är **kilo**.
+Ingen klass är fel. **Skarven** är fel. Precis som rymdsonden i början.
 
-Ingen av klasserna är fel. **Skarven** är fel.
-
-Precis som rymdsonden i morse.
-
-![w:360 Två nissar i olika rum som missförstår varandra](images/tva_rum_en_vag.png)
-
----
-
-## 🎤 Citat för dagen
-
-> **"Shake It Off"**
-> Taylor Swift, *1989* (2014)
-
-Så säger man till ett rött test. Rött är inget misslyckande. Det är ett **tips**. 🔴➡️🟢
-
-![w:360 Tomten som dansar och skakar av sig snön](images/tomte_shake_it_off.png)
-
-<!-- Källa: låttiteln "Shake It Off", Taylor Swift, singel 19 aug 2014, albumet 1989 (27 okt 2014) (kontrollerad med WebSearch, Wikipedia: https://en.wikipedia.org/wiki/Shake_It_Off). Bara titeln citeras, ingen låttext. -->
+![w:340 Två nissar i olika rum som missförstår varandra](images/tva_rum_en_vag.png)
 
 ---
 
@@ -279,26 +232,13 @@ public interface ISleighLoader
 }
 ```
 
+```csharp
+public const int MaxWeightInGrams = 500_000;   // 500 kilo
+
+public bool CanLift(IEnumerable<int> weightsInGrams) => weightsInGrams.Sum() <= MaxWeightInGrams;
+```
+
 Nu **står** enheten där ingen kan missa den.
-
----
-
-## Släden räknar nu i gram
-
-```csharp
-public class SleighLoader : ISleighLoader
-{
-    public const int MaxWeightInGrams = 500_000;   // 500 kilo
-
-    public bool CanLift(IEnumerable<int> weightsInGrams) => weightsInGrams.Sum() <= MaxWeightInGrams;
-}
-```
-
-Och i enhetstesterna blir siffrorna enhetsriktiga:
-
-```csharp
-Assert.True(loader.CanLift([100_000, 200_000]));
-```
 
 ---
 
@@ -308,19 +248,29 @@ Assert.True(loader.CanLift([100_000, 200_000]));
 Passed!  - Failed: 0, Passed: 12, Total: 12
 ```
 
-Och vilka tester hittade felet? **Inte** enhetstesterna. Det var **integrationstestet**, ett enda.
+Vilka tester hittade felet? **Inte** enhetstesterna. Ett enda integrationstest.
 
-![w:380 Nissar som firar vid en tavla med gröna kort](images/scrumtavla_nissar.png)
+![w:340 Nissar som firar vid en tavla med gröna kort](images/scrumtavla_nissar.png)
 
 ---
 
 ## 🍰 Marcus tips
 
-Skriv **enheten i namnet**. `WeightInGrams`, `TimeoutInSeconds`, `PriceInOre`. Det kostar tre sekunder att skriva och sparar dig tre timmar att felsöka.
+Skriv **enheten i namnet**: `WeightInGrams`, `TimeoutInSeconds`, `PriceInOre`. Tre sekunder att skriva, tre timmar sparade. (Clean code!)
 
 Och skriv **ett** integrationstest för varje skarv du är rädd för. Inte hundra. Ett.
 
-Det är som en kladdkaka: du smakar på varje del, men du bakar en liten **provkaka** innan du bjuder släkten.
+Som en kladdkaka: du smakar på varje del, men du bakar en liten **provkaka** innan du bjuder släkten.
+
+---
+
+## TL;DW
+
+**Vad är ett integrationstest?** Det är helt enkelt att vi testar att våra **riktiga delar fungerar ihop**.
+
+- 🧩 Riktiga delar tillsammans, låtsasdel bara vid **kanten** (nätverk, mejl, klockan, betalning).
+- 🔴 Felet sitter ofta i **skarven**, inte i klasserna. Alla enhetstester var gröna, ändå fel.
+- 🏷️ Skriv **enheten i namnet**, och ett integrationstest per skarv du är rädd för.
 
 ---
 
@@ -332,8 +282,4 @@ I er chatbox, vilken skarv är **mest skör**?
 - Historiken som sparas och skickas med igen
 - Det som formaterar texten
 
-Skriv ett integrationstest på **papper**: vilka riktiga delar, vad är kanten, vad ska hända?
-
-Nästa föreläsning: när en av delarna är en **databas**. 🗄️
-
-![w:300 Detektiv-Tomten med förstoringsglas](images/detektiv_tomte.png)
+Skriv ett integrationstest på **papper**: vilka riktiga delar, vad är kanten, vad ska hända? Nästa: när en av delarna är en **databas**. 🗄️

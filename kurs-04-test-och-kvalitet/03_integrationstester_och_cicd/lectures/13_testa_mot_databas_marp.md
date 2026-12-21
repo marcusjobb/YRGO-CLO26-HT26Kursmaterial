@@ -23,63 +23,43 @@ Marcus Ackre Medina · YRGO · CLO26
 
 Tomten läser brev. Varje brev går till chatten, och önskningen sparas i en **databas**.
 
-**Nisse Kajsa:** Jag har testat `LetterService` med en mock för databasen. Grönt!
+Nisse Kajsa testade med en **mock** av databasen. Grönt!
 
-**Tomten:** Bra. Då kör vi på julafton.
+Den 23 december kraschade programmet: *"no such table"*.
 
-*(23 december, kväll.)*
-
-**Tomten:** Kajsa. Greta skrev ett brev. Programmet **kraschade**. Det stod "no such table".
-
-**Nisse Kajsa:** ...Mocken har ju aldrig sett en tabell. 😳
+Mocken har ju aldrig sett en tabell. 😳
 
 ![w:320 Tomten som öppnar ett fel paket](images/tomte_fel_present.png)
 
 ---
 
-## Cliffhangern
+## Vi vill ha en riktig databas, men
 
-Mocken sa "sparat!" utan att spara något. Den kunde inte upptäcka att tabellen saknades.
-
-Vi vill testa mot en **riktig** databas. Men:
-
-- inte mot **produktionsdatabasen** (barnens riktiga brev!)
+- inte **produktionsdatabasen** (barnens riktiga brev!)
 - inte en som **delas** mellan testerna
 - inte en som tar **tio sekunder** att starta
 
-*Finns det en databas som är riktig, snabb och försvinner av sig själv?*
-
-![w:380 Tomten som tittar på en tom lista](images/tomte_last_fel.png)
-
----
-
 ## 🙋 Skrik om du kan svaret
 
-Vilken databas vi har använt i kursen **försvinner** när programmet stängs, och går att skapa på en millisekund?
-
-(Tips: den lagrar allt i **arbetsminnet** i stället för i en fil.)
-
-Svar på nästa bild.
+Vilken databas i kursen försvinner när programmet stängs? (Tips: den bor i **arbetsminnet**.)
 
 ---
 
 ## SQLite i minnet
 
-**SQLite** kan köras i läget `DataSource=:memory:`. Då bor hela databasen i **RAM**.
+`DataSource=:memory:` ger en databas i **RAM**.
 
 - 🏎️ Skapas på millisekunder
 - 🧹 Försvinner när anslutningen stängs
-- ✅ Är en **riktig** relationsdatabas: tabeller, SQL, begränsningar
+- ✅ En **riktig** relationsdatabas: tabeller, SQL, begränsningar
 
-Microsofts egen guide för EF Core pekar ut det som det bättre alternativet för tester, jämfört med EF Cores `InMemory`-leverantör.
+Microsofts EF Core-guide pekar ut den som bättre än EF Cores `InMemory`-leverantör för tester.
 
 <!-- Källa (kontrollerad med WebSearch 2026-12-15): Microsoft Learn, EF Core "Choosing a testing strategy" och "Testing without the database" (https://learn.microsoft.com/ef/core/testing/choosing-a-testing-strategy): InMemory-leverantören beskrivs som starkt begränsad och avrådd; SQLite i minnet ger bättre kompatibilitet med relationsdatabaser; en ny databas skapas när anslutningen öppnas och raderas när den stängs. -->
 
-![w:300 Snökula med en databas i](images/databas_snoglob.png)
-
 ---
 
-## Entiteten och kontexten
+## Koden vi testar
 
 ```csharp
 public class Wish
@@ -96,7 +76,7 @@ public class WishDbContext(DbContextOptions<WishDbContext> options) : DbContext(
 }
 ```
 
-Ett brev, ett svar, ett barn. Inget konstigt. EF Core, som i kurs 3. 🎅
+Ett brev, ett svar, ett barn. EF Core, som i kurs 3. 🎅
 
 ---
 
@@ -151,22 +131,13 @@ Först svaret, sedan sparandet. Om AI:n misslyckas ska **inget** sparas.
 ```csharp
 public sealed class TestDatabase : IDisposable
 {
-    private readonly SqliteConnection _connection = new("DataSource=:memory:");
+    private readonly SqliteConnection _connection = new("DataSource=:memory:"); // Här sätter vi databasen
 
     public WishDbContext Context { get; }
 
     public TestDatabase()
     {
         _connection.Open();   // databasen lever så länge anslutningen är öppen
-```
-
-Stänger du anslutningen är databasen **borta**. Därför öppnar vi den själva och håller den öppen.
-
----
-
-## Skapa tabellerna och städa
-
-```csharp
         var options = new DbContextOptionsBuilder<WishDbContext>()
             .UseSqlite(_connection)
             .Options;
@@ -174,7 +145,15 @@ Stänger du anslutningen är databasen **borta**. Därför öppnar vi den själv
         Context = new WishDbContext(options);
         Context.Database.EnsureCreated();
     }
+```
 
+Stänger du anslutningen är databasen **borta**. `EnsureCreated()` bygger tabellerna.
+
+---
+
+## Och städningen
+
+```csharp
     public void Dispose()
     {
         Context.Dispose();
@@ -183,9 +162,7 @@ Stänger du anslutningen är databasen **borta**. Därför öppnar vi den själv
 }
 ```
 
-`EnsureCreated()` bygger tabellerna. `Dispose()` släcker ljuset. 💡
-
-*(Det här är slutet av klassen från förra bilden.)*
+`Dispose()` släcker ljuset. 💡 *(Slutet på klassen från förra bilden.)*
 
 ---
 
@@ -204,8 +181,6 @@ public class LetterIntegrationTests : IDisposable
 ```
 
 Chatten, förrådet och databasen är **äkta**. Bara AI:n (kanten) är en fake.
-
-![w:320 Nissar som provtittar en snökula](images/nissar_sprint.png)
 
 ---
 
@@ -245,9 +220,7 @@ public async Task HandleLetterAsync_AiFails_SavesNothing()
 }
 ```
 
-Det här testet **kan inte skrivas** med en mock. Det går bara mot en riktig tabell. 🔍
-
-![w:280 Detektiv-Tomten med förstoringsglas](images/detektiv_tomte.png)
+Det här testet **går inte att skriva** med en mock. Det kräver en riktig tabell. 🔍
 
 ---
 
@@ -267,52 +240,38 @@ public async Task HandleLetterAsync_TwoLetters_AreKeptInOrder()
 }
 ```
 
-Vänd på det: vad händer om vi delar databasen mellan testerna? Nästa bild. 👇
-
 ---
 
-## 🙋 Skrik om du kan svaret
+## 🙋 Vad händer om testerna delar databas?
 
-Test 1 sparar ett brev från Greta. Test 3 förväntar sig **exakt två** brev.
-
-Om båda testerna delar **samma** databas, vad händer?
+Test 1 sparar ett brev. Test 3 förväntar sig **exakt två**.
 
 A. Inget, de påverkar inte varandra
-B. Test 3 hittar **tre** brev och blir rött, men bara ibland
+B. Test 3 hittar **tre** och blir rött, men bara **ibland**
 C. Databasen blir snällare
-
-Svar på nästa bild.
 
 ---
 
-## Svar: B (och det är det värsta)
+## 🙋
 
-Det blir rött **ibland**, beroende på **i vilken ordning** testerna körs. Ett sådant test kallas **flaky** (mer om det sist idag).
+**Svar: B**, och det är det värsta. Det blir rött beroende på **ordningen** testerna körs i. Ett sådant test är **flaky** (mer om det sist idag).
 
-Lösningen: **en ny, tom databas för varje test.**
-
-xUnit skapar en **ny instans av testklassen** för varje test. Då körs konstruktorn (`new TestDatabase()`) och `Dispose()` varje gång.
-
-Ny snökula, nytt test. ❄️
+Lösningen: **en ny, tom databas för varje test.** xUnit gör en ny instans av testklassen per test, så konstruktorn och `Dispose()` körs varje gång. Ny snökula, nytt test. ❄️
 
 <!-- Källa: xUnit skapar en ny instans av testklassen för varje testmetod (xUnit.net-dokumentationen, "Shared Context between Tests"): https://xunit.net/docs/shared-context -->
-
-![w:320 En maskerad nisse som sabotar en maskin](images/sabotor.png)
 
 ---
 
 ## ⚠️ Men det är inte din riktiga databas
 
-SQLite är **ingen** SQL Server. Några skillnader du kan stöta på:
+SQLite är **ingen** SQL Server. Två skillnader du kan stöta på:
 
-- 🔤 SQL Server jämför text utan hänsyn till versaler som standard, SQLite **gör skillnad** på `A` och `a`
-- 🧩 Funktioner som bara finns i en databas (till exempel `EF.Functions.DateDiffDay` för SQL Server) fungerar inte i SQLite
+- 🔤 SQL Server skiljer inte på `A` och `a` som standard. SQLite **gör det**.
+- 🧩 Funktioner som bara finns i en databas (till exempel `EF.Functions.DateDiffDay` i SQL Server) fungerar inte i SQLite.
 
-Därför: använd SQLite i minnet för det **vanliga**, och **ett** test mot den riktiga databasen om något är databas-specifikt.
+SQLite i minnet för det **vanliga**, och **ett** test mot den riktiga databasen om något är databas-specifikt.
 
 <!-- Källa: Microsoft Learn, EF Core "Choosing a testing strategy" (https://learn.microsoft.com/ef/core/testing/choosing-a-testing-strategy), kontrollerad med WebSearch 2026-12-15. -->
-
-![w:300 Tomten som ser skrämd ut](images/tomte_vettskramd.png)
 
 ---
 
@@ -320,11 +279,9 @@ Därför: använd SQLite i minnet för det **vanliga**, och **ett** test mot den
 
 Mocka **inte** det du vill veta något om. En mock av databasen kan aldrig berätta att tabellen saknas.
 
-Det är som att provsmaka kladdkakan med ett foto på kakan. Fotot ser jättegott ut. 📷
+Det är som att provsmaka kladdkakan med ett **foto** på kakan. Fotot ser jättegott ut. 📷
 
-Ta en liten **riktig** bit: en egen ugn, en egen form, en egen provkaka. Som SQLite i minnet: liten, riktig och slängd efter användning.
-
-![w:320 Tomten som provsmakar en kaka](images/tomte_product_owner.png)
+Ta en liten **riktig** bit: SQLite i minnet är liten, riktig och slängs efter användning.
 
 ---
 
@@ -334,6 +291,5 @@ I er chatbox:
 
 - Sparar ni historiken någonstans? Fil, databas, minne?
 - Vilket test skulle upptäcka att sparandet **inte** händer när AI:n felar?
-- Vilken **kant** lämnar ert program? (AI-tjänsten? Klockan?)
 
-Nästa föreläsning: **hur mycket** av koden testar vi egentligen, och vad är ett flaky test? 🧮
+Nästa: **hur mycket** av koden testar vi egentligen, och vad är ett flaky test? 🧮

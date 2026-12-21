@@ -370,6 +370,53 @@
       "upphovsratt": "genererad_ai",
       "id": "b-0026",
       "ateranvand_fran": "02_scrum_och_mockning/lectures/images"
+    },
+    {
+      "id": "b-0027",
+      "fil": "nisse_tre_dygn.png",
+      "beskrivning": "A shocked elf with wide eyes standing in front of a giant wall calendar where three whole days are crossed out in red, next to a huge stopwatch, a loaded sleigh waiting in the background",
+      "taggar": [
+        "tre-dygn",
+        "langsamma-tester",
+        "kalender",
+        "kurs4"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. A shocked elf with wide eyes standing in front of a giant wall calendar where three whole days are crossed out in red, next to a huge stopwatch, a loaded sleigh waiting in the background",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.034199,
+      "skapad": "2026-12-21",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0028",
+      "fil": "nisse_provsmakar.png",
+      "beskrivning": "A cheerful elf in a cozy kitchen tasting chocolate cake batter from a wooden spoon, a big mixing bowl of gooey batter in front of him, happy satisfied face",
+      "taggar": [
+        "provsmaka",
+        "kladdkaka",
+        "enhetstest",
+        "kurs4"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. A cheerful elf in a cozy kitchen tasting chocolate cake batter from a wooden spoon, a big mixing bowl of gooey batter in front of him, happy satisfied face",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.034193,
+      "skapad": "2026-12-21",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0029",
+      "fil": "paketstolpe.png",
+      "beskrivning": "A very tall, thin, wobbly tower made of a single column of stacked gift boxes leaning to one side, a worried elf trying to hold it steady, a wide stable pyramid shape drawn as a faint dotted outline next to it to show what is missing",
+      "taggar": [
+        "stolpe",
+        "testpyramid",
+        "kurs4"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. A very tall, thin, wobbly tower made of a single column of stacked gift boxes leaning to one side, a worried elf trying to hold it steady, a wide stable pyramid shape drawn as a faint dotted outline next to it to show what is missing",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361875,
+      "skapad": "2026-12-21",
+      "upphovsratt": "genererad_ai"
     }
   ]
 }

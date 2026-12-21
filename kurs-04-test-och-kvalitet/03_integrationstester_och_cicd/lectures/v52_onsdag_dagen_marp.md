@@ -9,7 +9,7 @@ footer: "© 2025–2026 Nion Education. Får inte användas av andra skolor utan
 
 # Onsdag vecka 52
 
-**Tentan, och sedan roboten som testar åt dig**
+**Tentadagen**
 
 23 december · online · YRGO · CLO26
 
@@ -19,24 +19,20 @@ footer: "© 2025–2026 Nion Education. Får inte användas av andra skolor utan
 
 ## 🎄 Sista dagen före jul
 
-Det här är dagen då vi gör två saker:
+Idag finns bara **en** sak: tentan, **09:00 till 11:00** på exam.net.
 
-1. **09:00 till 11:00:** tentan, på exam.net
-2. **Efter tentan:** en kort, mjuk avslutning före jul: teamet planerar julen, och vi tittar tillbaka på allt du lärt dig i år
+Sedan är du **ledig**. Ingen ny teori, ingen avslutning. God jul. ☕
 
-Ingen ny svår teori efter tentan. Du har förtjänat en mjuk landning. ☕
-
-![w:360](images/nissar_sprint.png)
+![w:340](images/nissar_sprint.png)
 
 ---
 
-## Tentan: det här behöver du veta
+## Det här behöver du veta
 
 Tentan handlar om **termerna** från termlistan, inte om att skriva kod. Du har sett dem alla på lektionerna.
 
-- Tentan räknas som din **repetition** idag
 - Fastnar du: gå vidare, kom tillbaka sist
-- Fel svar är inte farligt, tomma svar är det
+- Fel svar är inte farligt, **tomma svar är det**
 - Andas. Du kan det här mer än du tror 🎅
 
 > Har du läst termlistan en gång och gjort övningarna så är du redan långt.
@@ -53,78 +49,20 @@ Tentan handlar om **termerna** från termlistan, inte om att skriva kod. Du har 
 
 ⚠️ **Byt aldrig flik eller fönster under provet.** Exam.net märker det och låser ut dig.
 
-Tekniska regler och hjälpmedel står på första sidan i provet. Läs dem först.
+Regler och hjälpmedel står på första sidan i provet. Läs dem först.
 
 ---
 
-## Efter tentan: paus
+## Efter tentan
 
-Kliv upp. Drick något. Sträck på dig.
+Klart! Kliv upp, drick något, sträck på dig. 🎉
 
-![w:420](images/tomte_vettskramd.png)
+**24 december till 3 januari:** ingen undervisning och ingen schemalagd handledning. Ta det lugnt.
 
-Vi ses igen **efter pausen**. Vi tar inte upp en enda fråga från tentan idag.
+**Söndag 3 januari 23:59:** deadline **Inlämning 1** (Tomtens automagiska chatbox).
 
----
-
-## Agenda efter pausen
-
-1. 🎁 **22: Sprint review och planen över jul** (kort)
-2. 🎄 **23: Allt detta har du lärt dig i år** (julklappen från dig till dig själv)
-3. Backspegel, där du skriver själv först
-
-> CI/CD (**21**) är en **bonus** att läsa och prova över jul. Du behöver den inte idag.
-
-![w:380](images/scrumtavla_nissar.png)
-
----
-
-## Dagens ämnen
-
-- **22:** [🎁 Sprint review och planen över jul](22_sprint_review_och_jullov_marp.md)
-- **23:** [🎄 Allt detta har du lärt dig i år](23_aret_som_gatt_marp.md)
-- **21 (bonus, över jul):** [🤖 CI/CD och automatiserade tester](21_cicd_och_automatiserade_tester_marp.md)
-
-Övning att ta med dig över jul (ingen deadline, börjar med 🟢):
-
-- 🟢 **Din första workflow-fil** (`din_forsta_workflow.md`)
-
-![w:360](images/retro_tre_kolumner.png)
-
----
-
-## Backspegel (15 min)
-
-**Skriv själv först** (3 minuter), utan att fråga grannen:
-
-1. Vad ska mitt team ha **klart** till söndag 3 januari?
-2. Hur ska vi hålla kontakten över jul, och vem gör vad?
-3. Vilket **ord** kunde jag inte i september, men kan nu?
-4. Vad var det bästa med den här terminen?
-
-Sedan tar vi några snabba frågor tillsammans.
-
----
-
-## Det här gjorde vi
-
-- Du skrev **tentan** och har den bakom dig 🎉
-- Teamet **planerade sprinten** över jul
-- Vi tittade tillbaka på **allt du lärt dig i år**
-- Bonus över jul: du kan prova hur en **pipeline** testar åt dig (CI/CD)
-
-![w:380](images/kalender_jul.png)
-
----
-
-## Härnäst
-
-**24 dec till 3 jan:** ingen undervisning och ingen schemalagd handledning. Ledigt. Ta det.
-
-**Söndag 3 januari 23:59:** deadline för **Inlämning 1** (Tomtens automagiska chatbox).
-
-**Måndag 4 januari (online):** första lektionen efter jul. Grupperna presenterar chatboxen, sedan fortsätter vi med teststrategier och kodkvalitet.
-
-**Läxan över jul:** *Din första workflow-fil*. Frivillig bonus, ingen deadline, och den kan göra din inlämning bättre.
+**Måndag 4 januari (online):** vi ses igen. Grupperna presenterar chatboxen, och sedan tittar vi tillbaka på terminen.
 
 God jul, och tack för den här terminen! 🎅🎄
+
+![w:340](images/tomte_vettskramd.png)
