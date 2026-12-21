@@ -114,6 +114,32 @@ Varje steg börjar med ett bindestreck. `uses` betyder "använd en färdig bit s
 
 `run` kör ett **kommando**, precis som i din egen terminal. `restore` hämtar NuGet-paketen, `build` kompilerar och `test` kör testerna. Flaggorna `--no-restore` och `--no-build` betyder "gör inte om det du redan gjort", så det går snabbare. Misslyckas ett steg stannar roboten, och bocken blir röd.
 
+### Spärra på testtäckning
+
+Roboten kan också stoppa koden om för lite av den är testad. Du minns **testtäckning** från måndagen: hur stor del av raderna som körs av testerna. Vi sätter en gräns på **90 %**:
+
+```yaml
+      - name: Spärra under 90 % test-coverage
+        run: dotnet test /p:CollectCoverage=true /p:Threshold=90 /p:ThresholdType=line /p:ThresholdStat=total
+```
+
+Under 90 % blir steget rött, precis som om ett test hade fallerat. Så här läser du kommandot:
+
+| Del | Betyder |
+|---|---|
+| `CollectCoverage=true` | Mät täckningen när testerna körs |
+| `Threshold=90` | Gränsen är 90 |
+| `ThresholdType=line` | Räkna **rader** (inte grenar eller metoder) |
+| `ThresholdStat=total` | Räkna ihop **alla** projekt, så att ett litet hjälpprojekt inte fäller allt |
+
+Tre saker att veta:
+
+1. **Det krävs ett extra paket.** I testprojektet måste `coverlet.msbuild` finnas: `dotnet add package coverlet.msbuild`. Det som följer med xUnit-mallen, `coverlet.collector`, kan mäta täckning men **kan inte spärra**. Saknas paketet går steget grönt utan att kolla något, så en spärr som inte finns ser ut precis som en spärr som funkar. Kontrollera därför en gång att den kan bli röd (till exempel genom att tillfälligt höja gränsen till 100).
+2. **Testprojektet räknas aldrig.** Täckningen mäts på koden som testas, så den ska ligga i ett **annat projekt** än testerna. Ligger allt i samma projekt blir täckningen 0 % och spärren fäller alltid.
+3. **Det här steget bygger om koden**, därför står det utan `--no-build`. Mätaren behöver komma åt koden medan den byggs.
+
+90 % är en gräns som är hög men går att nå. Den säger **hur mycket** som testas, inte **hur bra** testerna är. Ett test utan `Assert` ger full täckning och ingen trygghet.
+
 ---
 
 ## En röd bock är din vän
@@ -203,7 +229,12 @@ jobs:
 
       - name: Kör testerna
         run: dotnet test --no-build --verbosity normal
+
+      - name: Spärra under 90 % test-coverage
+        run: dotnet test /p:CollectCoverage=true /p:Threshold=90 /p:ThresholdType=line /p:ThresholdStat=total
 ```
+
+Det sista steget kräver `coverlet.msbuild` i testprojektet (se *Spärra på testtäckning* ovan).
 
 <!-- nion-copyright -->
 <sub>© 2025–2026 Nion Education. Alla rättigheter förbehållna. Fritt att läsa, men får inte användas av andra skolor eller utbildningsanordnare utan skriftligt tillstånd från Nion Education. Delar bygger på källor som anges i respektive dokument.</sub>

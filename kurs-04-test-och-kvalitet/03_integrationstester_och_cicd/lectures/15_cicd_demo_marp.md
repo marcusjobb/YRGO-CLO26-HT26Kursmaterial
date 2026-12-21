@@ -65,6 +65,10 @@ jobs:
       - name: Hämta koden
         uses: actions/checkout@v7
 
+```
+---
+
+```yaml
       - name: Installera .NET
         uses: actions/setup-dotnet@v6
         with:
@@ -78,6 +82,19 @@ jobs:
 
       - name: Kör testerna
         run: dotnet test --no-build --verbosity normal
+
+      - name: Spärra under 90 % test-coverage
+        run: dotnet test /p:CollectCoverage=true /p:Threshold=90 /p:ThresholdType=line /p:ThresholdStat=total
+```
+
+---
+
+## Spärren: under 90 % blir bocken röd
+
+Sista steget stoppar koden om mindre än **90 %** av raderna testas. Det kräver paketet `coverlet.msbuild` i testprojektet:
+
+```bash
+dotnet add package coverlet.msbuild
 ```
 
 ---
