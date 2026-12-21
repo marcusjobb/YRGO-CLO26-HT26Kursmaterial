@@ -105,6 +105,54 @@
       "kostnad_usd": 0.0336175,
       "skapad": "2026-12-13",
       "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0008",
+      "fil": "tomte_failure_paket.png",
+      "beskrivning": "Santa Claus opening a neatly wrapped Christmas gift and discovering a big red warning tag with a white X and an exclamation mark inside, startled expression, wrapping paper flying",
+      "taggar": [
+        "nsubstitute",
+        "failure",
+        "felsvar",
+        "paket"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. Santa Claus opening a neatly wrapped Christmas gift and discovering a big red warning tag with a white X and an exclamation mark inside, startled expression, wrapping paper flying",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361375,
+      "skapad": "2026-12-16",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0009",
+      "fil": "nisse_mocken_bakom_skynke.png",
+      "beskrivning": "A cheerful Christmas elf standing behind a theatre curtain, holding up a funny fake smiling mask on a stick in front of his face, only his feet and the mask visible, as if playing a role",
+      "taggar": [
+        "nsubstitute",
+        "mock",
+        "fejk",
+        "skynke"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. A cheerful Christmas elf standing behind a theatre curtain, holding up a funny fake smiling mask on a stick in front of his face, only his feet and the mask visible, as if playing a role",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361575,
+      "skapad": "2026-12-16",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0010",
+      "fil": "rudolf_sjuk_slojor.png",
+      "beskrivning": "A sick cartoon reindeer with a glowing red nose lying in bed under a blanket, thermometer in his mouth, tissue box and a mug of tea on the nightstand, wearing a small white wedding veil on his antlers, a band-aid shaped like a broken heart on his cheek, sad but brave expression",
+      "taggar": [
+        "nsubstitute",
+        "rudolf",
+        "sjuk",
+        "fake-it"
+      ],
+      "prompt": "Comical flat comic-style cartoon, simple bold outlines, pastel colors, plain white background, no text or letters. A sick cartoon reindeer with a glowing red nose lying in bed under a blanket, thermometer in his mouth, tissue box and a mug of tea on the nightstand, wearing a small white wedding veil on his antlers, a band-aid shaped like a broken heart on his cheek, sad but brave expression",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03422425,
+      "skapad": "2026-12-16",
+      "upphovsratt": "genererad_ai"
     }
   ]
 }

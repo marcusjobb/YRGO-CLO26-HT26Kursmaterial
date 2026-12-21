@@ -140,6 +140,8 @@ public class FakeChatClient : IChatClient
 }
 ```
 
+--- 
+
 Och testet, AAA som vanligt:
 
 ```csharp
